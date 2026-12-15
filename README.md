@@ -31,7 +31,7 @@ This project demonstrates Python concepts such as:
 
 - Python 3
 - String Module
-- Secrets Module
+- Random Module
 
 ## Project Structure
 
